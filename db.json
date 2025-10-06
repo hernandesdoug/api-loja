@@ -1,0 +1,17 @@
+{
+    "usuarios": [
+        {
+            "id": "1",
+            "nome": "douglas",
+            "email": "douglas@gmail.com",
+            "senha": "1234"
+        }
+    ],
+    "clientes": [
+        {
+            "id": "1",
+            "nomeCliente": "douglas"
+        }
+    ]
+
+}

@@ -1,0 +1,24 @@
+{
+  "name": "api-ecommerce",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx json-server db.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hernandesdoug/api-ecommerce.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hernandesdoug/api-ecommerce/issues"
+  },
+  "homepage": "https://github.com/hernandesdoug/api-ecommerce#readme",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.3"
+  }
+}
