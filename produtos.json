@@ -1,0 +1,10 @@
+{
+    "produtos": [
+        {
+            "id": "1",
+            "produto": "televisao",
+            "preco": "1200.00",
+            "categoria": "eletrônico"
+        }
+    ]
+}
