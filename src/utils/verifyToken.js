@@ -8,7 +8,7 @@ function verifyToken (request, response, next) {
     if (!token){
         return response.status(401).json(
             {
-                message: "Not provided Token!",
+                message: "Token not provided!",
                 type: "error",
             }
         )
