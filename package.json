@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "api-ecommerce",
   "version": "1.0.0",
   "description": "",
@@ -20,5 +21,29 @@
   "homepage": "https://github.com/hernandesdoug/api-ecommerce#readme",
   "dependencies": {
     "json-server": "^1.0.0-beta.3"
+=======
+  "name": "api-loja",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.15.3",
+    "sequelize": "^6.37.7",
+    "stripe": "^19.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+>>>>>>> 303d468 (enviando repo para o github)
   }
 }

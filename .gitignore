@@ -1,2 +1,7 @@
 node_modules
+<<<<<<< HEAD
 package-lock.json
+=======
+package-lock.json
+.env
+>>>>>>> 303d468 (enviando repo para o github)
