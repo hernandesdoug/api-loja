@@ -44,7 +44,10 @@ O servidor iniciará na porta `3333`.
 | `/users/login`    | `POST`   | Valida credenciais (Compara hash com Bcrypt)         | `{ email, password }`                                                              | Não                  |
 | `/payment`        | `POST`   | realiza pagamento via stripe                         | `{ produto, price, currency }`                                                     | Sim                  |
 | `/orders`         | `GET`    | busca todos pedidos                                  | N/A                                                                                | Não                  |
-| `/orders/:id      | `GET`    | busca todos pedidos do usuário                       | ` id do usuário}`                                                                  | Sim                  |
+| `/orders/:id`     | `GET`    | busca todos pedidos do usuário                       | ` id do usuário}`                                                                  | Sim                  |
 | `/orders`         | `POST`   | cria pedido do usuário                               | `{ id, total_amount, status}`                                                      | Sim                  |
 
 
+## Melhorias
+- Migrar para Typescript
+- Incluir documentação Swagger e testes com Jest
